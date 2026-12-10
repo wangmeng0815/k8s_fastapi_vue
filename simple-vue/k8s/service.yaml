@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-frontend-svc             # 网络入口：提供稳定访问
+spec:
+  type: NodePort
+  selector:
+    svc: my-svc                # ③ 靠这个找 Pod（不是靠名字！）
+  ports:
+    - port: 80
+      targetPort: 80
+      nodePort: 30080

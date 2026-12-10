@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "fastapi-demo/.venv/bin/python",
+    "files.exclude": {
+        "**/__init__.py": true,
+        "**/__pycache__": true
+    }
+    // "python.analysis.extraPaths": ["fastapi-demo"]
+}
