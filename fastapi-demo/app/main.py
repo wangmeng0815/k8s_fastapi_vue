@@ -1,7 +1,3 @@
-from app.core.config import settings
-from app.core.logging import configure_logging
-
-
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
@@ -12,6 +8,11 @@ from app.core.exceptions import (
     TaskConflictError,
     TaskValidationError
 )
+from app.core.config import settings
+
+from app.core.logging import configure_logging
+
+#  Docker cache experiment for testing
 
 configure_logging()
 

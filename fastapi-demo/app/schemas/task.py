@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from app.core.constants import TaskStatus
 
-def clean_title(title: str) -> str:
+def clean_title(title: object) -> str:
     if not isinstance(title, str):
         raise ValueError("Title must be a string")
 
