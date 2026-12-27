@@ -1,10 +1,13 @@
 from typing import Annotated
 from fastapi import Depends
 
-from app.repositories.task_repository import TaskRepository
+from app.repositories.json_task_repository import (
+    JsonTaskRepository
+)
+
 from app.services.task_service import TaskService
 
-repository = TaskRepository()
+repository = JsonTaskRepository()
 
 # Service实例
 task_service = TaskService(repository)
