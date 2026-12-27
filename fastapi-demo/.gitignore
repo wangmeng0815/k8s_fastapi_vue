@@ -5,10 +5,25 @@ build/
 dist/
 wheels/
 *.egg-info
+
+# Test cache
 .pytest_cache/
+.coverage
+htmlcov/
 
 # Virtual environments
-.venv
+.venv/
 
 # Environment variables
 .env
+.env.*
+!.env.example
+
+# Runtime application data
+/data/
+
+# Temporary JSON files
+.tasks-*.tmp
+
+# macOS
+.DS_Store

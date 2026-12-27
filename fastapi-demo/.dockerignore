@@ -1,21 +1,41 @@
-
+# Virtual environments
 .venv/
+
+# Git
 .git/
 .gitignore
 
+# Python cache
 __pycache__/
 *.py[cod]
 
+# Test and tool cache
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
-
 .coverage
 htmlcov/
 
+# Environment variables
 .env
 .env.*
 !.env.example
 
+# Tests
 tests/
+
+# Learning files
+learn/
+experiments/
+main-old.py
+
+# Runtime application data
+data/
+day9-c4-data/
+day9-c4-other/
+
+# Temporary JSON files
+**/.tasks-*.tmp
+
+# macOS
 .DS_Store
